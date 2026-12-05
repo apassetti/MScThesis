@@ -34,7 +34,7 @@ Sniffles2, AnnotSV, WhatsHap (Singularity), Python 3 with pandas and Biopython.
 
 1. Edit the path variables at the top of each script (`PROJECT`, `TOOLS`, `REF_DIR`, ...).
    All paths are placeholders (`/path/to/...`).
-2. Put your targeted regions in `$PROJECT/target_regions.bed`.
+2. Put the targeted region(s) in `$PROJECT/target_regions.bed`.
 3. Create a `logs/` folder, then submit in order: `sbatch run_preprocess.sh`, `run_pipeline.sh`,
    `run_annotation.sh`, `run_phasing.sh`.
 4. Run the `analysis/` scripts in numeric order.
