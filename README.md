@@ -1,8 +1,10 @@
 # ONT targeted variant calling: basecalling-mode comparison
 
-Bash/Python workflow used to call and compare small variants (SNPs) and structural variants in a
-targeted region sequenced with Oxford Nanopore, across three basecalling modes
-(**Fast**, **HAC**, **SUP**) and two SNP callers (**bcftools**, **Clair3**).
+This Bash/Python pipeline calls and compares small variants (SNPs) in a targeted
+region sequenced with Oxford Nanopore. It evaluates three basecalling modes
+(**Fast**, **HAC**, **SUP**) using two SNP callers (**bcftools**, **Clair3**),
+providing a foundation for benchmarking both the callers and ONT basecalling
+algorithms.
 
 ## Repository layout
 
